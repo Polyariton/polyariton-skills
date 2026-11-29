@@ -1,0 +1,26 @@
+id: 30s-brand-story
+title: 30-секундная брендовая история
+aspectRatio: "9:16"
+durationSec: 30
+notes: "Проблема → встреча с продуктом → результат. Держите одного персонажа во всех шотах."
+shots:
+  - name: problem
+    durationSec: 7
+    preset: handheld-tracking
+    onScreenText: "{pain}"
+    prompt: "handheld tracking of {character} facing {pain}, realistic everyday setting, tense mood, 9:16"
+  - name: discovery
+    durationSec: 10
+    preset: pan-right-smooth
+    onScreenText: "{product}"
+    prompt: "smooth pan introducing {product} to {character}, warmer light, sense of relief, 9:16"
+  - name: result
+    durationSec: 8
+    preset: crane-up-high
+    onScreenText: "{result}"
+    prompt: "crane up revealing the positive result after using {product}, hopeful cinematic tone, 9:16"
+  - name: cta
+    durationSec: 5
+    preset: push-in-dramatic
+    onScreenText: "{cta}"
+    prompt: "dramatic push in on {product} and brand mark, clear final call to action, 9:16"

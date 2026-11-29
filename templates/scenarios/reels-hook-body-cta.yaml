@@ -1,0 +1,21 @@
+id: reels-hook-body-cta
+title: Классический Reels — хук / тело / CTA
+aspectRatio: "9:16"
+durationSec: 15
+notes: "Универсальная схема для селлеров и SMM. Меняйте только промпты и текст на экране."
+shots:
+  - name: hook
+    durationSec: 3
+    preset: whip-pan-left
+    onScreenText: "{hook_line}"
+    prompt: "fast whip pan into the subject, punchy first frame, curiosity gap, 9:16"
+  - name: body
+    durationSec: 9
+    preset: dolly-in-slow
+    onScreenText: "{proof}"
+    prompt: "controlled dolly in explaining the offer with a clear visual proof, 9:16"
+  - name: cta
+    durationSec: 3
+    preset: crash-zoom-out
+    onScreenText: "{cta}"
+    prompt: "short crash zoom out to a clean end card with the call to action, 9:16"

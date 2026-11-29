@@ -1,0 +1,21 @@
+id: 15s-product-ad
+title: 15-секундная товарная реклама
+aspectRatio: "9:16"
+durationSec: 15
+notes: "Хук → демо продукта → оффер и CTA. Отдельные шоты можно переснимать независимо."
+shots:
+  - name: hook
+    durationSec: 3
+    preset: crash-zoom-in
+    onScreenText: "{offer_short}"
+    prompt: "dramatic crash zoom onto {product}, cinematic lighting, sharp detail, high energy, 9:16"
+  - name: demo
+    durationSec: 8
+    preset: orbit-right-180
+    onScreenText: "{benefit}"
+    prompt: "smooth orbit around {product} in use, clean commercial look, visible benefit, 9:16"
+  - name: cta
+    durationSec: 4
+    preset: dolly-in-slow
+    onScreenText: "{cta}"
+    prompt: "slow dolly in on {product} and logo, confident finish, clear call to action, 9:16"
