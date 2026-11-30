@@ -1,3 +1,0 @@
-polyariton/polyariton-skills
-Split from /home/artem/ru-higgsfield at commit 2791a1e on 2026-11-29.
-The original monorepo was not modified.
